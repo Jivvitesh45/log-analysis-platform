@@ -1,0 +1,43 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys, traceback; sys.stdout = open('err.txt', 'w', encoding='utf-8'); sys.stderr = sys.stdout; import main
+                                                                                                         ^^^^^^^^^^^
+  File "D:\Users\Jivvitesh\OneDrive\Desktop\codex\log-analysis-platform\backend\main.py", line 1, in <module>
+    from fastapi import FastAPI, UploadFile, File, HTTPException
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\__init__.py", line 7, in <module>
+    from .applications import FastAPI as FastAPI
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\applications.py", line 16, in <module>
+    from fastapi import routing
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\routing.py", line 24, in <module>
+    from fastapi.dependencies.models import Dependant
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\dependencies\models.py", line 3, in <module>
+    from fastapi.security.base import SecurityBase
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\security\__init__.py", line 1, in <module>
+    from .api_key import APIKeyCookie as APIKeyCookie
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\security\api_key.py", line 3, in <module>
+    from fastapi.openapi.models import APIKey, APIKeyIn
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\fastapi\openapi\models.py", line 28, in <module>
+    class Contact(BaseModel):
+    ...<5 lines>...
+            extra = "allow"
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\main.py", line 221, in __new__
+    inferred = ModelField.infer(
+        name=var_name,
+    ...<3 lines>...
+        config=config,
+    )
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\fields.py", line 506, in infer
+    return cls(
+        name=name,
+    ...<7 lines>...
+        field_info=field_info,
+    )
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\fields.py", line 436, in __init__
+    self.prepare()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\fields.py", line 546, in prepare
+    self._set_default_and_type()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Jivvitesh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\fields.py", line 578, in _set_default_and_type
+    raise errors_.ConfigError(f'unable to infer type for attribute "{self.name}"')
+pydantic.errors.ConfigError: unable to infer type for attribute "name"

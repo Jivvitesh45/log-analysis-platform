@@ -1,0 +1,19 @@
+2024-06-12 10:01:45 INFO UserService User 10293 logged in
+2024-06-12 10:02:01 INFO PaymentService Payment initiated for user 10293
+2024-06-12 10:02:02 ERROR PaymentService Database connection timeout
+2024-06-12 10:02:03 WARN PaymentService Retry attempt 1 failed
+2024-06-12 10:02:04 ERROR PaymentService Database connection timeout
+2024-06-12 10:02:05 WARN PaymentService Retry attempt 2 failed
+2024-06-12 10:02:06 ERROR PaymentService Database connection timeout
+2024-06-12 10:02:07 ERROR PaymentService Transaction aborted for user 10293
+2024-06-12 10:02:08 ERROR FrontendService API Failure format invalid
+2024-06-12 10:02:09 ERROR BackgroundWorker Memory Warning: High memory usage detected
+2024-06-12 10:02:10 INFO UserService User 10294 session started
+2024-06-12 10:02:15 ERROR DatabaseService Memory Warning: Swap space low
+2024-06-12 10:03:00 ERROR PaymentService Database connection timeout
+2024-06-12 10:03:01 ERROR PaymentService Database connection timeout
+2024-06-12 10:03:02 ERROR FrontendService API Failure 500 internal server error
+2024-06-12 10:03:03 ERROR PaymentService Database connection timeout
+2024-06-12 10:03:04 ERROR DatabaseService Database connection timeout
+2024-06-12 10:03:05 ERROR PaymentService Database connection timeout
+2024-06-12 10:03:06 ERROR FrontendService API Failure response timeout
